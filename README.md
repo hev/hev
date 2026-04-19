@@ -1,12 +1,10 @@
 ### Hi there 👋
 
 My name is Adam, but on the Internet I usually go by @hev (or sometimes @aHev when that's taken).
-Currently I am working on [vibe check](https://github.com/hev/vibecheck) an intuitive YAML based agent DSL. 
+Currently I am an independent consultant focusing on search and evals.
 
-- ⭐️ Give [vibe check](https://github.com/hev/vibecheck) a star 
-- 💬 Ask me about evals and observability
-- 😎 Signup for the [developer preview](https://vibescheck.io/)!
-
+- ⭐️ Give [tpuff](https://github.com/hev/tpuff) a star 
+- 💬 Ask me about evals, searhc, or observability
 
 <!--
 **hev/hev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
