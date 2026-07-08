@@ -3,8 +3,8 @@
 My name is Adam, but on the Internet I usually go by @hev (or sometimes @aHev when that's taken).
 Currently I am an independent consultant focusing on search and evals.
 
-- ⭐️ Give [tpuff](https://github.com/hev/tpuff) a star 
-- 💬 Ask me about evals, searhc, or observability
+- ⭐️ Give [hev ask](https://github.com/hev/ask) a star and try it out on your docs
+- 💬 Ask me about search/retrieval, evals and observability
 
 <!--
 **hev/hev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
