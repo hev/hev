@@ -3,7 +3,7 @@
 My name is Adam, but on the Internet I usually go by @hev (or sometimes @aHev when that's taken).
 Currently I am an independent consultant focusing on search and evals.
 
-- ⭐️ Give [hev ask](https://github.com/hev/ask) a star and try it out on your docs
+- ⭐️ Give [hev layer](https://github.com/hev/layer) a star and try it out on your vector search system
 - 💬 Ask me about search/retrieval, evals and observability
 
 <!--
