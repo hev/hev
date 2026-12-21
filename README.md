@@ -1,10 +1,9 @@
 ### Hi there 👋
 
-My name is Adam, but on the Internet I usually go by @hev (or sometimes @aHev when that's taken).
-Currently I am an independent consultant focusing on search and evals.
+My name is Adam, but on the Internet I usually go by @hev. I am building a [retrieval engine](hevlayer.com), and a
+[coding harness](hevkit.com) built on top of it. 
 
-- ⭐️ Give [hev layer](https://github.com/hev/layer) a star and try it out on your vector search system
-- 💬 Ask me about search/retrieval, evals and observability
+- ⭐️ Give [hev kit](https://github.com/hev/kit) a star and try it out
 
 <!--
 **hev/hev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
