@@ -1,7 +1,7 @@
 ### Hi there 👋
 
-My name is Adam, but on the Internet I usually go by @hev. I am building a [retrieval engine](hevlayer.com), and a
-[coding harness](hevkit.com) built on top of it. 
+My name is Adam, but on the Internet I usually go by @hev. I am building a [retrieval engine](hevlayer.com), with a
+[coding harness](hevkit.com) on top of it. 
 
 - ⭐️ Give [hev kit](https://github.com/hev/kit) a star and try it out
 
