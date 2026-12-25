@@ -1,9 +1,10 @@
 ### Hi there 👋
 
-My name is Adam, but on the Internet I usually go by @hev. I am building a [retrieval engine](hevlayer.com), with a
-[coding harness](hevkit.com) on top of it. 
+My name is Adam, but on the Internet I usually go by @hev. I am building [hev layer](https://hevlayer.com), an object-storage-native database and retrieval engine, with [hev kit](https://hevkit.com), my personal coding-agent harness.
 
-- ⭐️ Give [hev kit](https://github.com/hev/kit) a star and try it out
+- ⚡ **Try or benchmark [hev layer](https://hevlayer.com)** — open an issue if you want to push the single-node S3 + NVMe limits.
+- 🛠️ Check out [hev kit](https://hevkit.com) — the personal coding-agent harness I build it with.
+
 
 <!--
 **hev/hev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
